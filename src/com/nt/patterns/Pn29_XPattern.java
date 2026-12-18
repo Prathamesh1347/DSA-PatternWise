@@ -1,0 +1,33 @@
+package com.nt.patterns;
+
+import java.util.Scanner;
+
+public class Pn29_XPattern {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter N: ");
+		int n = sc.nextInt();
+
+		for(int i = 1 ; i<=n ; i++) {
+			for(int j = 1; j<=n ; j++) {
+				if(i==j || i+j==6) {
+				System.out.print("*");
+			}else {
+				System.out.print(" ");
+			}
+			}
+						
+			
+			System.out.println();
+		}
+		
+		sc.close();
+	}
+	
+//	*       *
+//	  *   *
+//	    *
+//	  *   *
+//	*       *
+
+}
