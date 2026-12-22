@@ -19,5 +19,12 @@ public class Pn14_ReapetedNumberPattern {
 		
 		sc.close();
 	}
+//	Enter N: 
+//		5
+//		1
+//		22
+//		333
+//		4444
+//		55555
 
 }

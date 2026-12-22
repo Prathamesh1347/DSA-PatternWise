@@ -10,7 +10,9 @@ public class Pn04_LeftAlignedInvertedTriangle {
 
 		
 		for(int i = 1 ; i<=n ; i++) {
-			for(int j = 1; j<=i ; j++) {
+//			for(int j = 1; j<=i ; j++) { soln is below !
+			
+				for(int j = 1; j<=i-1 ; j++) {
 				System.out.print("   ");
 			}
 			for( int k = i; k <= n ; k++) {

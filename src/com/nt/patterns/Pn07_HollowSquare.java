@@ -28,6 +28,18 @@ public class Pn07_HollowSquare {
 		
 		sc.close();
 	}
+//	Enter N: 
+//		5
+//		 *  *  *  *  * 
+//
+//		 *           * 
+//
+//		 *           * 
+//
+//		 *           * 
+//
+//		 *  *  *  *  * 
+
 	
 
 }

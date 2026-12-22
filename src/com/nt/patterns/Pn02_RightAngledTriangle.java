@@ -20,5 +20,17 @@ public class Pn02_RightAngledTriangle {
 		
 		sc.close();
 	}
+//	Enter N: 
+//		5
+//		 * 
+//
+//		 *  * 
+//
+//		 *  *  * 
+//
+//		 *  *  *  * 
+//
+//		 *  *  *  *  * 
+
 
 }

@@ -10,7 +10,8 @@ public class Pn05_RightAlignedTriangle {
 
 		
 		for(int i = 1 ; i<=n ; i++) {
-			for(int j = i; j<=n ; j++) {
+//			for(int j = i; j<= n ; j++) {   // before
+			for(int j = i; j<= n-1 ; j++) { // after
 				System.out.print("   ");
 			}
 			for( int k = 1; k <= i ; k++) {

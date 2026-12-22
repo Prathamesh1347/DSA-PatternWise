@@ -20,5 +20,19 @@ public class Pn01_Square {
 		
 		sc.close();
 	}
+//	Enter Length: 
+//		5
+//		Enter Width: 
+//		5
+//		 *  *  *  *  * 
+//
+//		 *  *  *  *  * 
+//
+//		 *  *  *  *  * 
+//
+//		 *  *  *  *  * 
+//
+//		 *  *  *  *  * 
+
 
 }

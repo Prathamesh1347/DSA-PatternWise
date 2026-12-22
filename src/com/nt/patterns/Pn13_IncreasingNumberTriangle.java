@@ -19,5 +19,13 @@ public class Pn13_IncreasingNumberTriangle {
 		
 		sc.close();
 	}
+//	Enter N: 
+//		5
+//		1
+//		12
+//		123
+//		1234
+//		12345
+
 
 }

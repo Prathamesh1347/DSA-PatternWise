@@ -26,5 +26,16 @@ public class Pn12_HollowPyramid {
 		
 		sc.close();
 	}
+//	Enter N: 
+//		5
+//		             * 
+//
+//		          *     * 
+//
+//		       *           * 
+//
+//		    *                 * 
+//
+//		 *  *  *  *  *  *  *  *  * 
 
 }
