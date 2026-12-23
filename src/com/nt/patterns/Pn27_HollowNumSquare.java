@@ -20,4 +20,13 @@ public class Pn27_HollowNumSquare {
 		}
 		sc.close();
 	}
+//	Enter N: 
+//		5
+//		12345
+//		22
+//		33
+//		44
+//		12345
+
+
 }
