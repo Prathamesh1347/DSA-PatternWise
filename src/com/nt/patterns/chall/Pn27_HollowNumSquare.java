@@ -12,8 +12,10 @@ public class Pn27_HollowNumSquare {
 			for(int j = 1; j<= n ; j++) {
 				if(i==1||i==n ) {
 				System.out.print(j);
-				}else if(i==j || j ==n) {
+				}else if(j==1 || j ==n) {
 					System.out.print(i);
+				}else {
+					System.out.print(" ");
 				}
 			}
 			System.out.println();

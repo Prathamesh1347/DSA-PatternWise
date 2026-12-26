@@ -40,5 +40,18 @@ public class Pn28_HollowDiamond {
 
 		sc.close();
 	}
+	
+	
+//	Enter N: 
+//		5
+//		    *
+//		   * *
+//		  *   *
+//		 *     *
+//		*       *
+//		 *     *
+//		  *   *
+//		   * *
+//		    *
 
 }
