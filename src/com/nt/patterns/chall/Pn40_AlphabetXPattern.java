@@ -29,7 +29,7 @@ public class Pn40_AlphabetXPattern {
 
                 // Empty spaces
                 else {
-                    System.out.print(" ");
+                    System.out.print("  ");
                 }
             }
 
